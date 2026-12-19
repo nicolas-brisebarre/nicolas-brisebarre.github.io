@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Nicolas Brisebarre</title>
+  <script>
+    (function () {
+      var langs = navigator.languages || [navigator.language || navigator.userLanguage || 'en'];
+      var dest = 'index.html.en';
+      for (var i = 0; i < langs.length; i++) {
+        if (langs[i].substring(0, 2).toLowerCase() === 'fr') {
+          dest = 'index.html.fr';
+          break;
+        }
+      }
+      window.location.replace(dest);
+    })();
+  </script>
+</head>
+<body>
+  <p><a href="index.html.fr">Français</a> · <a href="index.html.en">English</a></p>
+</body>
+</html>
