@@ -1,0 +1,88 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<HTML>
+<HEAD><meta http-equiv="Content-Type" content="text/html;
+  charset=utf-8" />
+<meta name="Author" content="Nicolas Brisebarre" lang="fr" xml:lang="fr" />
+<TITLE>Nicolas Brisebarre - Home Page</TITLE>
+</HEAD>
+<BODY>
+
+<div class="right" align="right">
+      <a href="index.html.fr"><img border="1" src="drapFrancais.gif" alt="Flag"></a>
+	<br><a href="index.html.fr">Version fran&ccedil;aise</a>
+    </div>
+
+
+<!-- <center><a href="http://math.univ-lyon1.fr/SoutienTunaAltinel/" target="_blank"><img border="0" src="tuna.png" width="800"></a></center>
+
+<p></p>
+
+<!-- Click on the image to access the support page for Tuna Altinel and see the evolution of his situation. 
+
+<p></p>
+
+<HR> -->
+
+<H1>Nicolas Brisebarre</H1>
+
+I am a researcher at <a href="https://www.axiommath.ai/" target="_blank">Axiom Math</a>, on leave from <a href="https://www.cnrs.fr/index.html" target="_blank">C.N.R.S.</a>
+
+My research deals with problems related to computer arithmetic (the aim is to improve the quality, the accuracy, the speed and the cost of computations on a machine). In this work, I like to use tools from algorithmic number theory, approximation theory, computer algebra and diophantine approximation.
+<br>
+<p>
+
+
+<HR>
+
+<h3>How to contact me</h3>
+        
+<ul>
+<li>E-mail: <A HREF="mailto:Nicolas(pif)Brisebarre(paf)cnrs(boum)fr" target="_blank">Nicolas(pif)Brisebarre(paf)cnrs(boum)fr</a> or  <A HREF="mailto:nicolas(paf)axiommath(boum)ai" target="_blank">nicolas(paf)axiommath(boum)ai</a> 
+(replace (pif) with ., (paf) with @ and (boum) with .)
+</ul>
+ 
+<HR>
+
+
+<h3>Research</h3>
+<ul>
+<li>
+<a href="etud.html.en">Students I am lucky to work or have worked with</a></li>
+<li>
+<a href="publi.html.en">Works and  publications</a></li>
+<!-- <li>
+<a href="exposes.html.en">Talks</a></li> -->
+</ul>
+<HR>
+
+
+<h3>Links to other sites </h3> 
+<UL>
+<li> The <A HREF="https://maths.anu.edu.au/" target="_blank">Mathematical 
+Sciences Institute</A>
+of the <a href="https://www.anu.edu.au/" target="_blank">Australian National University</a>
+</li>
+<li> <A
+HREF="https://www.gdr-ifm.fr/" target="_blank">
+The CNRS Mathematical Computer Science Network</A>
+</li>
+<li> <A
+HREF="https://www.math.u-bordeaux.fr/~lasjauni/" target="_blank">
+Everything You Always Wanted to Know About Formal Numbers (But
+were Afraid to Ask)</A>
+</li>
+<li> <A HREF="https://voiladiffusion.jimdofree.com/les-maths-et-moi/" target="_blank">Bruno Martins</A>
+</li>
+<li> <A HREF="https://partisanboulanger.com/" target="_blank">Bastien's (wonderful) bakery</A>
+</li>
+</UL>
+<HR>
+
+
+<ADDRESS>
+Last modification: December 1, 2026
+</ADDRESS>
+</BODY>
+</HTML>
+
+
